@@ -61,4 +61,4 @@ compare-pie: $(TARGET) $(TARGET_PIE)
 	@echo ""
 	@echo "--- aslr_demo_pie (PIE) ---"
 	@echo "AAAA" | ./$(TARGET_PIE) 2>/dev/null || true
-	@echo "Dien ket qua vao bang trong LY_THUYET_VA_MO_RONG.md (muc 6.2)"
+	@echo "So sanh dia chi main giua hai lan chay (ghi lai neu can)."
