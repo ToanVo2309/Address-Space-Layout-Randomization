@@ -13,7 +13,7 @@ TARGET_PIE = aslr_demo_pie
 all: $(TARGET)
 
 $(TARGET): aslr_demo.c
-	$(CC) $(CFLAGS) aslr_demo.c -o $(TARGET) -ldl -ldl
+	$(CC) $(CFLAGS) aslr_demo.c -o $(TARGET) -ldl
 	@echo "Build aslr_demo (no PIE). Chay: ./$(TARGET)"
 	@echo "ASLR OFF: sudo sysctl -w kernel.randomize_va_space=0"
 	@echo "ASLR ON:  sudo sysctl -w kernel.randomize_va_space=2"
